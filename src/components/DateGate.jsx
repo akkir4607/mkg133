@@ -104,7 +104,7 @@ export default function DateGate({ onUnlock }) {
 
         <div className="mt-6 flex flex-wrap items-center justify-center gap-2">
           <span className="text-xs text-white/40">Quick pick:</span>
-          {["01/01", "14/02", `${CORRECT[0]}${CORRECT[1]}/06`, "25/12"].map((q) => (
+          {["09/Jan", "09/08"].map((q) => (
             <button
               key={q}
               type="button"
