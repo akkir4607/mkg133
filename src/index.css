@@ -1,1 +1,6 @@
 @import "tailwindcss";
+@media (max-width: 1280px) {
+  html {
+    -webkit-text-size-adjust: none;
+  }
+}
